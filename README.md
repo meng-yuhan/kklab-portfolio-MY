@@ -1,38 +1,40 @@
-# MENG YUHAN Portfolio
+# MENG YUHAN Portfolio — フォーク版
 
-GitHub Pages にそのまま置ける、ビルド不要の個人ポートフォリオサイトです。
+**[▶ 公開サイトを開く](https://meng-yuhan.github.io/kklab-portfolio-MY/)**
+
+自己紹介と制作作品を紹介するポートフォリオのフォーク版です。
+
+現在のメインポートフォリオは [meng-yuhan.github.io](https://meng-yuhan.github.io/) です。
+
+## 主な機能・見どころ
+
+- 自己紹介・学習内容・経歴の紹介
+- 作品の紹介と公開ページへのリンク
+- 日本語／英語の切り替え
+- ダーク／ライトテーマの切り替え
+
+## 使用技術
+
+HTML / CSS / JavaScript
 
 ## ファイル構成
 
-- `index.html`
-- `style.css`
-- `script.js`
-- `README.md`
-- `profile.jpeg`
-- `my-kiro-samples/sweets/`
+- `index.html`：ページ構成・作品紹介
+- `style.css`：配色・レイアウト
+- `script.js`：言語・テーマ切り替え
+- `profile.jpeg`：プロフィール画像
+- `prime-factorization-game/`：素因数分解ゲーム
 
-追加のビルドツール、npm、外部CDN、フレームワークは不要です。
+## ローカルで確認する
 
-## 編集する場所
+ビルドやパッケージのインストールは不要です。このリポジトリをダウンロードし、フォルダ内で次を実行します。
 
-- プロフィール文: `index.html` の About セクション
-- プロジェクト: `index.html` の Projects セクション
-- SNSリンク: `index.html` の Contact セクション
-- 色: `style.css` の `:root` と `[data-theme="light"]` にある `--accent` などの変数
+```sh
+python3 -m http.server 8000
+```
 
-`TODO:` と書かれている部分は、未指定項目のプレースホルダです。公開前に必要に応じて置き換えてください。
+ブラウザで <http://localhost:8000/> を開きます。
 
-## GitHub Pages へのデプロイ手順
+## 公開・更新
 
-1. GitHub で新しいリポジトリを作成します。ユーザーサイトとして公開する場合、リポジトリ名は `meng-yuhan.github.io` にします。
-2. このフォルダ内の `index.html`、`style.css`、`script.js`、`README.md`、`profile.jpeg` と `my-kiro-samples/sweets/` をリポジトリのルートに置きます。
-3. 変更を commit して、`main` ブランチへ push します。
-4. GitHub のリポジトリ画面で `Settings` を開きます。
-5. 左メニューの `Pages` を開きます。
-6. `Build and deployment` の `Source` で `Deploy from a branch` を選びます。
-7. `Branch` を `main`、フォルダを `/(root)` にして保存します。
-8. 数分後、GitHub Pages の公開URLからサイトを確認できます。
-
-## ローカル確認
-
-`index.html` をブラウザで開くと確認できます。テーマ切替と言語切替はブラウザの `localStorage` に保存されます。
+GitHub Pagesの `main` ブランチ・ルートフォルダ（`/`）から公開しています。ファイルを編集して `main` に反映すると、公開サイトが更新されます。
